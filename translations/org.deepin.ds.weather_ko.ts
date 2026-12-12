@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="ko" sourcelanguage="en">
+<context>
+    <name>InstallPrompt</name>
+    <message>
+        <source>Weather Plugin Notice</source>
+        <translation>날씨 플러그인 알림</translation>
+    </message>
+    <message>
+        <source>Reload Now</source>
+        <translation>지금 다시 불러오기</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>나중에</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been installed. To show weather in the taskbar and keep it updating, the taskbar needs to be reloaded. If you reload it now, the weather plugin will appear and begin updating.</source>
+        <translation>날씨 플러그인이 설치되었습니다. 작업 표시줄에 날씨를 표시하고 계속 업데이트하려면 작업 표시줄을 다시 불러와야 합니다. 지금 다시 불러오면 날씨 플러그인이 표시되고 업데이트를 시작합니다.</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been updated. To keep it displayed and updating normally, the taskbar needs to be reloaded. If you reload it now, the taskbar will recover shortly.</source>
+        <translation>날씨 플러그인이 업데이트되었습니다. 계속 정상적으로 표시되고 업데이트되도록 하려면 작업 표시줄을 다시 불러와야 합니다. 지금 다시 불러오면 작업 표시줄이 곧 복구됩니다.</translation>
+    </message>
+</context>
+<context>
+    <name>LocationSettingsDialog</name>
+    <message>
+        <source>Weather Location Settings</source>
+        <translation>날씨 위치 설정</translation>
+    </message>
+    <message>
+        <source>Choose whether the weather applet follows your current location or stays fixed on a city.</source>
+        <translation>날씨 애플릿이 현재 위치를 따를지, 특정 도시로 고정할지 선택합니다.</translation>
+    </message>
+    <message>
+        <source>Locate</source>
+        <translation>위치 찾기</translation>
+    </message>
+    <message>
+        <source>Current city refreshed.</source>
+        <translation>현재 도시를 새로 고쳤습니다.</translation>
+    </message>
+    <message>
+        <source>Current city filled in.</source>
+        <translation>현재 도시를 입력했습니다.</translation>
+    </message>
+    <message>
+        <source>Automatic location</source>
+        <translation>자동 위치</translation>
+    </message>
+    <message>
+        <source>Manual city</source>
+        <translation>수동 도시</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>모드</translation>
+    </message>
+    <message>
+        <source>City</source>
+        <translation>도시</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>취소</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>저장</translation>
+    </message>
+    <message>
+        <source>Use the locate button to refresh the current city</source>
+        <translation>현재 도시를 새로 고치려면 위치 찾기 버튼을 사용하세요</translation>
+    </message>
+    <message>
+        <source>Refresh the automatically detected city</source>
+        <translation>자동으로 감지된 도시 새로 고침</translation>
+    </message>
+    <message>
+        <source>Type a city name and choose a suggestion</source>
+        <translation>도시 이름을 입력하고 제안을 선택하세요</translation>
+    </message>
+    <message>
+        <source>Locating...</source>
+        <translation>위치 찾는 중...</translation>
+    </message>
+</context>
+<context>
+    <name>WeatherProvider</name>
+    <message>
+        <source>MET Norway</source>
+        <translation>MET Norway</translation>
+    </message>
+    <message>
+        <source>Open-Meteo</source>
+        <translation>Open-Meteo</translation>
+    </message>
+    <message>
+        <source>Location lookup already in progress</source>
+        <translation>위치 조회가 이미 진행 중입니다</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>알 수 없음</translation>
+    </message>
+    <message>
+        <source>Clear sky</source>
+        <translation>맑음</translation>
+    </message>
+    <message>
+        <source>Partly cloudy</source>
+        <translation>부분적으로 흐림</translation>
+    </message>
+    <message>
+        <source>Fog</source>
+        <translation>안개</translation>
+    </message>
+    <message>
+        <source>Drizzle</source>
+        <translation>이슬비</translation>
+    </message>
+    <message>
+        <source>Rain</source>
+        <translation>비</translation>
+    </message>
+    <message>
+        <source>Snow</source>
+        <translation>눈</translation>
+    </message>
+    <message>
+        <source>Rain showers</source>
+        <translation>소나기</translation>
+    </message>
+    <message>
+        <source>Snow showers</source>
+        <translation>눈 소나기</translation>
+    </message>
+    <message>
+        <source>Thunderstorm</source>
+        <translation>뇌우</translation>
+    </message>
+    <message>
+        <source>Sleet</source>
+        <translation>진눈깨비</translation>
+    </message>
+    <message>
+        <source>Cloudy</source>
+        <translation>흐림</translation>
+    </message>
+    <message>
+        <source>%1%2</source>
+        <translation>%1%2</translation>
+    </message>
+    <message>
+        <source>%1/%2</source>
+        <translation>%1/%2</translation>
+    </message>
+    <message>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <source>Implemented</source>
+        <translation>구현됨</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>전역</translation>
+    </message>
+    <message>
+        <source>User-Agent</source>
+        <translation>User-Agent</translation>
+    </message>
+    <message>
+        <source>Best default choice: global coverage, no API key, forecast quality is high.</source>
+        <translation>기본 선택으로 가장 적합함: 전 세계 지원, API 키 불필요, 높은 예보 품질.</translation>
+    </message>
+    <message>
+        <source>Candidate</source>
+        <translation>후보</translation>
+    </message>
+    <message>
+        <source>United States</source>
+        <translation>미국</translation>
+    </message>
+    <message>
+        <source>High-quality official data, but only suitable for US locations.</source>
+        <translation>고품질의 공식 데이터이지만 미국 위치에만 적합합니다.</translation>
+    </message>
+    <message>
+        <source>API key</source>
+        <translation>API 키</translation>
+    </message>
+    <message>
+        <source>Global and mature, but setup cost is higher because an API key is required.</source>
+        <translation>전 세계적으로 성숙한 서비스이지만 API 키가 필요해 설정 비용이 더 높습니다.</translation>
+    </message>
+    <message>
+        <source>Station-based</source>
+        <translation>관측소 기반</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>없음</translation>
+    </message>
+    <message>
+        <source>Useful for current observations near airports, but weak for general forecast UX.</source>
+        <translation>공항 근처의 현재 관측에는 유용하지만 일반적인 예보 사용 경험은 약합니다.</translation>
+    </message>
+    <message>
+        <source>Legacy</source>
+        <translation>레거시</translation>
+    </message>
+    <message>
+        <source>Legacy US feeds</source>
+        <translation>레거시 미국 피드</translation>
+    </message>
+    <message>
+        <source>Legacy source kept for compatibility in libgweather, not a good new integration target.</source>
+        <translation>libgweather와의 호환성을 위해 유지되는 레거시 소스이며 새 통합 대상으로는 적합하지 않습니다.</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>사용할 수 없음</translation>
+    </message>
+    <message>
+        <source>Weather unavailable</source>
+        <translation>날씨를 사용할 수 없음</translation>
+    </message>
+    <message>
+        <source>Location: %1
+Weather: %2  %3
+Updated: %4</source>
+        <translation>위치: %1
+날씨: %2  %3
+업데이트: %4</translation>
+    </message>
+    <message>
+        <source>Location unavailable</source>
+        <translation>위치를 사용할 수 없음</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <source>Now</source>
+        <translation>지금</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>새로 고침</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>설정</translation>
+    </message>
+</context>
+</TS>

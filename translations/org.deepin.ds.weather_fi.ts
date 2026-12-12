@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="fi" sourcelanguage="en">
+<context>
+    <name>InstallPrompt</name>
+    <message>
+        <source>Weather Plugin Notice</source>
+        <translation>Sääliitännäisen ilmoitus</translation>
+    </message>
+    <message>
+        <source>Reload Now</source>
+        <translation>Lataa uudelleen nyt</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>Myöhemmin</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been installed. To show weather in the taskbar and keep it updating, the taskbar needs to be reloaded. If you reload it now, the weather plugin will appear and begin updating.</source>
+        <translation>Sääliitännäinen on asennettu. Jotta sää näkyy tehtäväpalkissa ja päivittyy edelleen, tehtäväpalkki on ladattava uudelleen. Jos lataat sen uudelleen nyt, sääliitännäinen ilmestyy ja alkaa päivittyä.</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been updated. To keep it displayed and updating normally, the taskbar needs to be reloaded. If you reload it now, the taskbar will recover shortly.</source>
+        <translation>Sääliitännäinen on päivitetty. Jotta se näkyy ja päivittyy normaalisti, tehtäväpalkki on ladattava uudelleen. Jos lataat sen uudelleen nyt, tehtäväpalkki palautuu pian.</translation>
+    </message>
+</context>
+<context>
+    <name>LocationSettingsDialog</name>
+    <message>
+        <source>Weather Location Settings</source>
+        <translation>Sääsijainnin asetukset</translation>
+    </message>
+    <message>
+        <source>Choose whether the weather applet follows your current location or stays fixed on a city.</source>
+        <translation>Valitse, seuraako sääsovelma nykyistä sijaintiasi vai pysyykö se kiinnitettynä kaupunkiin.</translation>
+    </message>
+    <message>
+        <source>Locate</source>
+        <translation>Paikanna</translation>
+    </message>
+    <message>
+        <source>Current city refreshed.</source>
+        <translation>Nykyinen kaupunki päivitetty.</translation>
+    </message>
+    <message>
+        <source>Current city filled in.</source>
+        <translation>Nykyinen kaupunki täytetty.</translation>
+    </message>
+    <message>
+        <source>Automatic location</source>
+        <translation>Automaattinen sijainti</translation>
+    </message>
+    <message>
+        <source>Manual city</source>
+        <translation>Manuaalinen kaupunki</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>Tila</translation>
+    </message>
+    <message>
+        <source>City</source>
+        <translation>Kaupunki</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Peruuta</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Tallenna</translation>
+    </message>
+    <message>
+        <source>Use the locate button to refresh the current city</source>
+        <translation>Päivitä nykyinen kaupunki Paikanna-painikkeella</translation>
+    </message>
+    <message>
+        <source>Refresh the automatically detected city</source>
+        <translation>Päivitä automaattisesti havaittu kaupunki</translation>
+    </message>
+    <message>
+        <source>Type a city name and choose a suggestion</source>
+        <translation>Kirjoita kaupungin nimi ja valitse ehdotus</translation>
+    </message>
+    <message>
+        <source>Locating...</source>
+        <translation>Paikannetaan...</translation>
+    </message>
+</context>
+<context>
+    <name>WeatherProvider</name>
+    <message>
+        <source>MET Norway</source>
+        <translation>MET Norway</translation>
+    </message>
+    <message>
+        <source>Open-Meteo</source>
+        <translation>Open-Meteo</translation>
+    </message>
+    <message>
+        <source>Location lookup already in progress</source>
+        <translation>Sijainnin haku on jo käynnissä</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Tuntematon</translation>
+    </message>
+    <message>
+        <source>Clear sky</source>
+        <translation>Selkeää</translation>
+    </message>
+    <message>
+        <source>Partly cloudy</source>
+        <translation>Puolipilvistä</translation>
+    </message>
+    <message>
+        <source>Fog</source>
+        <translation>Sumua</translation>
+    </message>
+    <message>
+        <source>Drizzle</source>
+        <translation>Tihkusadetta</translation>
+    </message>
+    <message>
+        <source>Rain</source>
+        <translation>Sadetta</translation>
+    </message>
+    <message>
+        <source>Snow</source>
+        <translation>Lunta</translation>
+    </message>
+    <message>
+        <source>Rain showers</source>
+        <translation>Sadekuuroja</translation>
+    </message>
+    <message>
+        <source>Snow showers</source>
+        <translation>Lumikuuroja</translation>
+    </message>
+    <message>
+        <source>Thunderstorm</source>
+        <translation>Ukkosta</translation>
+    </message>
+    <message>
+        <source>Sleet</source>
+        <translation>Räntää</translation>
+    </message>
+    <message>
+        <source>Cloudy</source>
+        <translation>Pilvistä</translation>
+    </message>
+    <message>
+        <source>%1%2</source>
+        <translation>%1%2</translation>
+    </message>
+    <message>
+        <source>%1/%2</source>
+        <translation>%1/%2</translation>
+    </message>
+    <message>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <source>Implemented</source>
+        <translation>Toteutettu</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>Globaali</translation>
+    </message>
+    <message>
+        <source>User-Agent</source>
+        <translation>User-Agent</translation>
+    </message>
+    <message>
+        <source>Best default choice: global coverage, no API key, forecast quality is high.</source>
+        <translation>Paras oletusvalinta: globaali kattavuus, ei API-avainta ja korkea ennustelaatu.</translation>
+    </message>
+    <message>
+        <source>Candidate</source>
+        <translation>Vaihtoehto</translation>
+    </message>
+    <message>
+        <source>United States</source>
+        <translation>Yhdysvallat</translation>
+    </message>
+    <message>
+        <source>High-quality official data, but only suitable for US locations.</source>
+        <translation>Laadukasta virallista dataa, mutta sopii vain Yhdysvaltojen sijainteihin.</translation>
+    </message>
+    <message>
+        <source>API key</source>
+        <translation>API-avain</translation>
+    </message>
+    <message>
+        <source>Global and mature, but setup cost is higher because an API key is required.</source>
+        <translation>Globaali ja kypsä, mutta käyttöönoton kustannus on suurempi, koska API-avain vaaditaan.</translation>
+    </message>
+    <message>
+        <source>Station-based</source>
+        <translation>Asemapohjainen</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Ei mitään</translation>
+    </message>
+    <message>
+        <source>Useful for current observations near airports, but weak for general forecast UX.</source>
+        <translation>Hyödyllinen lentoasemien lähellä oleviin havaintoihin, mutta heikko yleiseen ennustekokemukseen.</translation>
+    </message>
+    <message>
+        <source>Legacy</source>
+        <translation>Vanhentunut</translation>
+    </message>
+    <message>
+        <source>Legacy US feeds</source>
+        <translation>Vanhat Yhdysvaltain syötteet</translation>
+    </message>
+    <message>
+        <source>Legacy source kept for compatibility in libgweather, not a good new integration target.</source>
+        <translation>Vanhentunut lähde, joka on säilytetty libgweatherissa yhteensopivuuden vuoksi; ei hyvä kohde uudelle integraatiolle.</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>Ei saatavilla</translation>
+    </message>
+    <message>
+        <source>Weather unavailable</source>
+        <translation>Säätiedot eivät ole saatavilla</translation>
+    </message>
+    <message>
+        <source>Location: %1
+Weather: %2  %3
+Updated: %4</source>
+        <translation>Sijainti: %1
+Sää: %2  %3
+Päivitetty: %4</translation>
+    </message>
+    <message>
+        <source>Location unavailable</source>
+        <translation>Sijainti ei ole saatavilla</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <source>Now</source>
+        <translation>Nyt</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Päivitä</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Asetukset</translation>
+    </message>
+</context>
+</TS>

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="es" sourcelanguage="en">
+<context>
+    <name>InstallPrompt</name>
+    <message>
+        <source>Weather Plugin Notice</source>
+        <translation>Aviso del complemento del tiempo</translation>
+    </message>
+    <message>
+        <source>Reload Now</source>
+        <translation>Recargar ahora</translation>
+    </message>
+    <message>
+        <source>Later</source>
+        <translation>Más tarde</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been installed. To show weather in the taskbar and keep it updating, the taskbar needs to be reloaded. If you reload it now, the weather plugin will appear and begin updating.</source>
+        <translation>El complemento del tiempo se ha instalado. Para mostrar el tiempo en la barra de tareas y mantenerlo actualizado, es necesario recargar la barra de tareas. Si la recargas ahora, el complemento del tiempo aparecerá y comenzará a actualizarse.</translation>
+    </message>
+    <message>
+        <source>The weather plugin has been updated. To keep it displayed and updating normally, the taskbar needs to be reloaded. If you reload it now, the taskbar will recover shortly.</source>
+        <translation>El complemento del tiempo se ha actualizado. Para que siga mostrándose y actualizándose con normalidad, es necesario recargar la barra de tareas. Si la recargas ahora, la barra de tareas se recuperará en breve.</translation>
+    </message>
+</context>
+<context>
+    <name>LocationSettingsDialog</name>
+    <message>
+        <source>Weather Location Settings</source>
+        <translation>Configuración de ubicación del tiempo</translation>
+    </message>
+    <message>
+        <source>Choose whether the weather applet follows your current location or stays fixed on a city.</source>
+        <translation>Elija si el applet del tiempo sigue su ubicación actual o permanece fijo en una ciudad.</translation>
+    </message>
+    <message>
+        <source>Locate</source>
+        <translation>Localizar</translation>
+    </message>
+    <message>
+        <source>Current city refreshed.</source>
+        <translation>Ciudad actual actualizada.</translation>
+    </message>
+    <message>
+        <source>Current city filled in.</source>
+        <translation>Ciudad actual completada.</translation>
+    </message>
+    <message>
+        <source>Automatic location</source>
+        <translation>Ubicación automática</translation>
+    </message>
+    <message>
+        <source>Manual city</source>
+        <translation>Ciudad manual</translation>
+    </message>
+    <message>
+        <source>Mode</source>
+        <translation>Modo</translation>
+    </message>
+    <message>
+        <source>City</source>
+        <translation>Ciudad</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Cancelar</translation>
+    </message>
+    <message>
+        <source>Save</source>
+        <translation>Guardar</translation>
+    </message>
+    <message>
+        <source>Use the locate button to refresh the current city</source>
+        <translation>Use el botón Localizar para actualizar la ciudad actual</translation>
+    </message>
+    <message>
+        <source>Refresh the automatically detected city</source>
+        <translation>Actualizar la ciudad detectada automáticamente</translation>
+    </message>
+    <message>
+        <source>Type a city name and choose a suggestion</source>
+        <translation>Escriba el nombre de una ciudad y elija una sugerencia</translation>
+    </message>
+    <message>
+        <source>Locating...</source>
+        <translation>Localizando...</translation>
+    </message>
+</context>
+<context>
+    <name>WeatherProvider</name>
+    <message>
+        <source>MET Norway</source>
+        <translation>MET Noruega</translation>
+    </message>
+    <message>
+        <source>Open-Meteo</source>
+        <translation>Open-Meteo</translation>
+    </message>
+    <message>
+        <source>Location lookup already in progress</source>
+        <translation>La búsqueda de ubicación ya está en curso</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Desconocido</translation>
+    </message>
+    <message>
+        <source>Clear sky</source>
+        <translation>Cielo despejado</translation>
+    </message>
+    <message>
+        <source>Partly cloudy</source>
+        <translation>Parcialmente nublado</translation>
+    </message>
+    <message>
+        <source>Fog</source>
+        <translation>Niebla</translation>
+    </message>
+    <message>
+        <source>Drizzle</source>
+        <translation>Llovizna</translation>
+    </message>
+    <message>
+        <source>Rain</source>
+        <translation>Lluvia</translation>
+    </message>
+    <message>
+        <source>Snow</source>
+        <translation>Nieve</translation>
+    </message>
+    <message>
+        <source>Rain showers</source>
+        <translation>Chubascos</translation>
+    </message>
+    <message>
+        <source>Snow showers</source>
+        <translation>Chubascos de nieve</translation>
+    </message>
+    <message>
+        <source>Thunderstorm</source>
+        <translation>Tormenta eléctrica</translation>
+    </message>
+    <message>
+        <source>Sleet</source>
+        <translation>Aguanieve</translation>
+    </message>
+    <message>
+        <source>Cloudy</source>
+        <translation>Nublado</translation>
+    </message>
+    <message>
+        <source>%1%2</source>
+        <translation>%1%2</translation>
+    </message>
+    <message>
+        <source>%1/%2</source>
+        <translation>%1/%2</translation>
+    </message>
+    <message>
+        <source>%1 %2</source>
+        <translation>%1 %2</translation>
+    </message>
+    <message>
+        <source>Implemented</source>
+        <translation>Implementado</translation>
+    </message>
+    <message>
+        <source>Global</source>
+        <translation>Global</translation>
+    </message>
+    <message>
+        <source>User-Agent</source>
+        <translation>User-Agent</translation>
+    </message>
+    <message>
+        <source>Best default choice: global coverage, no API key, forecast quality is high.</source>
+        <translation>Mejor opción predeterminada: cobertura global, sin clave de API y con alta calidad de pronóstico.</translation>
+    </message>
+    <message>
+        <source>Candidate</source>
+        <translation>Candidato</translation>
+    </message>
+    <message>
+        <source>United States</source>
+        <translation>Estados Unidos</translation>
+    </message>
+    <message>
+        <source>High-quality official data, but only suitable for US locations.</source>
+        <translation>Datos oficiales de alta calidad, pero solo adecuados para ubicaciones de Estados Unidos.</translation>
+    </message>
+    <message>
+        <source>API key</source>
+        <translation>Clave de API</translation>
+    </message>
+    <message>
+        <source>Global and mature, but setup cost is higher because an API key is required.</source>
+        <translation>Global y maduro, pero el costo de configuración es mayor porque requiere una clave de API.</translation>
+    </message>
+    <message>
+        <source>Station-based</source>
+        <translation>Basado en estaciones</translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation>Ninguno</translation>
+    </message>
+    <message>
+        <source>Useful for current observations near airports, but weak for general forecast UX.</source>
+        <translation>Útil para observaciones actuales cerca de aeropuertos, pero débil para una experiencia general de pronóstico.</translation>
+    </message>
+    <message>
+        <source>Legacy</source>
+        <translation>Heredado</translation>
+    </message>
+    <message>
+        <source>Legacy US feeds</source>
+        <translation>Fuentes heredadas de EE. UU.</translation>
+    </message>
+    <message>
+        <source>Legacy source kept for compatibility in libgweather, not a good new integration target.</source>
+        <translation>Fuente heredada mantenida por compatibilidad en libgweather; no es un buen objetivo para nuevas integraciones.</translation>
+    </message>
+    <message>
+        <source>Unavailable</source>
+        <translation>No disponible</translation>
+    </message>
+    <message>
+        <source>Weather unavailable</source>
+        <translation>Tiempo no disponible</translation>
+    </message>
+    <message>
+        <source>Location: %1
+Weather: %2  %3
+Updated: %4</source>
+        <translation>Ubicación: %1
+Tiempo: %2  %3
+Actualizado: %4</translation>
+    </message>
+    <message>
+        <source>Location unavailable</source>
+        <translation>Ubicación no disponible</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <source>Now</source>
+        <translation>Ahora</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Actualizar</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Ajustes</translation>
+    </message>
+</context>
+</TS>
