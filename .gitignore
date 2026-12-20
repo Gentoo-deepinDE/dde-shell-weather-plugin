@@ -1,3 +1,7 @@
 debian/
 *.deb
 *.ddeb
+
+# AreaCity administrative-division generator cache
+scripts/ok_*.csv
+scripts/ok_*.7z
